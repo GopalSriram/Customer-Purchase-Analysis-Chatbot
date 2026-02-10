@@ -1,0 +1,11 @@
+flask
+flask-cors
+sqlalchemy
+psycopg2-binary
+sentence-transformers
+scikit-learn
+numpy
+pandas
+openai
+torch
+gunicorn
